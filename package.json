@@ -1,6 +1,6 @@
 {
   "name": "@formizeflow/next",
-  "version": "0.2.12",
+  "version": "0.2.13",
   "description": "Next.js helpers for FormFlow onboarding: signUid, decide, reportConversion and a FormFlowOnboarding server component.",
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/formizeflow/formflow-next.git" },
@@ -20,7 +20,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },
-  "dependencies": { "@formizeflow/sdk": "^0.4.8", "@formizeflow/react": "^0.3.10" },
+  "dependencies": { "@formizeflow/sdk": "^0.4.9", "@formizeflow/react": "^0.3.11" },
   "peerDependencies": { "next": ">=15", "react": ">=18" },
   "devDependencies": { "@types/node": "^22.10.0", "@types/react": "^19.0.0", "next": "^16.0.0", "react": "^19.0.0", "tsup": "^8.3.0", "typescript": "^5.7.0", "vitest": "^4.1.11" },
   "publishConfig": { "access": "public", "provenance": true }
